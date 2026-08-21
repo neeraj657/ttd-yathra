@@ -1,0 +1,47 @@
+export const siteConfig = {
+  name: "TTD Yatra",
+  tagline: "Thoughtfully Planned Tirupati Pilgrimages",
+  description: "Plan a peaceful and comfortable Tirupati pilgrimage with trusted local assistance, premium stays, transportation, darshan guidance, and personalized travel support.",
+  phone: "+91 94400 12345",
+  whatsappPhone: "+919440012345",
+  email: "support@ttdyatra.com",
+  officeAddress: "Plot No. 42, Alipiri Bypass Road, Near Garuda Circle, Tirupati, Andhra Pradesh - 517501, India",
+  hours: "Open 24 Hours / 7 Days a Week for Devotees",
+  navLinks: [
+    { label: "Home", href: "/" },
+    { label: "Services", href: "/#services" },
+    { label: "Packages", href: "/#packages" },
+    { label: "3D Journey", href: "/#journey" },
+    { label: "Destinations", href: "/#destinations" },
+    { label: "About Us", href: "/about" },
+    { label: "FAQ", href: "/#faq" },
+    { label: "Contact", href: "/contact" },
+  ],
+  footerLinks: {
+    pilgrimages: [
+      { label: "2-Day Tirupati Darshan", href: "/packages/2-day-tirupati-darshan" },
+      { label: "3-Day Family Pilgrimage", href: "/packages/3-day-family-pilgrimage" },
+      { label: "4-Day Temple Circuit", href: "/packages/4-day-temple-circuit" },
+      { label: "Custom Group Yatra", href: "/contact" },
+    ],
+    services: [
+      { label: "Hotels & Stays", href: "/#services" },
+      { label: "Car Rentals & Transfers", href: "/#services" },
+      { label: "Darshan Guidance", href: "/#services" },
+      { label: "Local Sightseeing", href: "/#services" },
+      { label: "Senior Citizen Care", href: "/#services" },
+    ],
+    destinations: [
+      { label: "Tirumala Hills (Lord Balaji)", href: "/#destinations" },
+      { label: "Padmavathi Temple Tiruchanur", href: "/#destinations" },
+      { label: "Kapila Theertham", href: "/#destinations" },
+      { label: "Sri Kalahasti Temple", href: "/#destinations" },
+    ],
+    quickLinks: [
+      { label: "About TTD Yatra", href: "/about" },
+      { label: "Contact & Helpline", href: "/contact" },
+      { label: "Frequently Asked Questions", href: "/#faq" },
+      { label: "Why Choose Us", href: "/#why-choose-us" },
+    ],
+  },
+};

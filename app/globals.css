@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdfbf7;
+  --foreground: #1e1b18;
+  
+  --card: #ffffff;
+  --card-foreground: #1e1b18;
+  
+  --popover: #ffffff;
+  --popover-foreground: #1e1b18;
+  
+  --primary: #75141d;
+  --primary-foreground: #ffffff;
+  --primary-light: #941b26;
+  --primary-dark: #540c13;
+  
+  --accent-gold: #c98a2c;
+  --accent-gold-light: #e5a93b;
+  --accent-gold-dark: #9e6a1c;
+  --accent-saffron: #d96b14;
+  
+  --secondary: #f4eee2;
+  --secondary-foreground: #4a3b32;
+  
+  --muted: #f3ede2;
+  --muted-foreground: #6b635b;
+  
+  --border: #e8ded1;
+  --input: #e8ded1;
+  --ring: #c98a2c;
+  
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --font-serif: var(--font-cinzel), serif;
+  --font-display: var(--font-playfair), serif;
+  --font-sans: var(--font-jakarta), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Devotional & Luxury Accents */
+.temple-gradient {
+  background: linear-gradient(135deg, #75141d 0%, #4a0c12 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #e5a93b 0%, #c98a2c 50%, #9e6a1c 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #d98218 0%, #c98a2c 50%, #9e6a1c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  border-color: rgba(201, 138, 44, 0.35);
+  box-shadow: 0 0 20px -5px rgba(201, 138, 44, 0.15);
+}
+
+.sacred-shadow {
+  box-shadow: 0 10px 30px -10px rgba(117, 20, 29, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+}
+
+.sacred-shadow-hover {
+  box-shadow: 0 20px 40px -15px rgba(117, 20, 29, 0.14), 0 8px 16px -4px rgba(201, 138, 44, 0.08);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4eee2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c98a2c;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #75141d;
+}
+
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-subtle {
+  animation: float-subtle 4s ease-in-out infinite;
+}
